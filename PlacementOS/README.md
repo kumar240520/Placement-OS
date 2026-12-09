@@ -1,0 +1,10 @@
+# PlacementOS — source prototype
+Open this folder in Android Studio with JDK 17, Android SDK 36 and Gradle 8.11.1 (or compatible). Sync Gradle, then Build > Build APK(s). The debug APK is normally app/build/outputs/apk/debug/app-debug.apk. Transfer to either phone and allow installation from the chosen file manager if prompted. Use the same signing key for updates. No internet permission is requested by the app.
+
+Features: first-launch calendar, 84-day curriculum, rotating technical/project/design slot, local SharedPreferences progress, daily checklists, capped spaced review list, 25-minute foreground timer, score logging, completion bars, blue light/dark themes, JSON backup and restore. Import replaces local progress; export first. The 12-week curriculum repeats after day 84. Notes are included for selected topics; other topics have practice objectives. The assessment screen records externally obtained scores, not built-in exams. The timetable is fixed with rule-based revision, not score-adaptive. No notifications, automatic missed-task rescheduling or full mastery analytics yet. Source has not been compiled or device-tested because Android SDK/Gradle are unavailable in the authoring environment.
+
+## v1.1 reminders and desk mode
+Enable notifications and precise alarms in Profile on newer Android versions. Reminders occur 10 and 5 minutes before each regular session, at start and at end. Recovery days have no automatic alarms. Android may delay alarms without exact-alarm permission or under device power restrictions. Desk mode keeps the screen awake and shows the next-session countdown or elapsed scheduled session time. Existing 25-minute focus timer remains. This source has not been compiled or device-tested.
+
+## v1.2 Adaptive review
+Record topic accuracy in each daily topic card. Scores below 70% select a weak topic from the previous 14 days for a 15-minute review within the next eligible subject session. One review per subject per day; two-day cooldown; review accuracy of 80% clears the weak flag. The core curriculum and time slots remain unchanged. Scores and selections are saved locally. No Android build/device test performed.

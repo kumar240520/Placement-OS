@@ -1,0 +1,1 @@
+plugins { id 'com.android.application' }; android { namespace 'com.placementos'; compileSdk 36; defaultConfig { applicationId 'com.placementos'; minSdk 24; targetSdk 36; versionCode 3; versionName '1.2' } }
